@@ -1,0 +1,55 @@
+#aspire-admin-ajax-search {
+	margin: 12px 0 18px;
+	padding: 12px 14px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-left: 4px solid #2271b1;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, .04);
+}
+
+#aspire-admin-ajax-search p {
+	margin: 0 0 8px;
+}
+
+#aspire-admin-ajax-search input[type="search"] {
+	max-width: min(520px, 100%);
+	margin-left: 8px;
+}
+
+#aspire-admin-ajax-search-status {
+	margin: 8px 0;
+}
+
+#aspire-admin-ajax-search-results {
+	margin-top: 10px;
+}
+
+#aspire-admin-ajax-search-results .aspire-admin-ajax-results-table {
+	margin-top: 8px;
+}
+
+#aspire-admin-ajax-search-results td {
+	vertical-align: top;
+}
+
+#aspire-admin-ajax-search-pagination {
+	margin: 10px 0 2px;
+}
+
+#aspire-admin-ajax-search-pagination .aspire-admin-ajax-pagination {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+body.aspire-admin-ajax-search-active #posts-filter {
+	display: none;
+}
+
+@media screen and (max-width: 782px) {
+	#aspire-admin-ajax-search input[type="search"] {
+		display: block;
+		max-width: 100%;
+		margin: 6px 0 0;
+	}
+}

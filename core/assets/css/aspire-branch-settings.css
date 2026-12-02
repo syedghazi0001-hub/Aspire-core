@@ -1,0 +1,21 @@
+.aspire-branch-image-controls {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-top: 10px;
+}
+
+.aspire-branch-image-preview {
+	display: block;
+	width: min(100%, 320px);
+	height: auto;
+	margin-top: 16px;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	background: #f6f7f7;
+}
+
+.aspire-branch-image-preview[hidden] {
+	display: none;
+}

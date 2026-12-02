@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Aspire branch image placeholder</title>
+  <desc id="desc">A map pin and laboratory cross on a calm blue background.</desc>
+  <rect width="1200" height="800" fill="#eaf3f8"/>
+  <path d="M0 590c170-92 290-75 430-8 155 75 292 85 440 13 119-58 214-66 330-22v227H0z" fill="#d8e9f1"/>
+  <circle cx="600" cy="330" r="176" fill="#fff" opacity=".96"/>
+  <path d="M600 152c-101 0-183 82-183 183 0 135 183 315 183 315s183-180 183-315c0-101-82-183-183-183zm0 251a68 68 0 1 1 0-136 68 68 0 0 1 0 136z" fill="#28799b"/>
+  <path d="M579 259h42v42h42v42h-42v42h-42v-42h-42v-42h42z" fill="#fff"/>
+  <text x="600" y="720" text-anchor="middle" fill="#385c6c" font-family="Arial, sans-serif" font-size="35" letter-spacing="4">ASPIRE LAB BRANCH</text>
+</svg>
